@@ -1,0 +1,6 @@
+# IDE / agent 元数据
+.codebuddy/
+
+# 系统文件
+Thumbs.db
+desktop.ini
